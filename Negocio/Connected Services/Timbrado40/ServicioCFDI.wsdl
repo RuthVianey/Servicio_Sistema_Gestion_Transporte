@@ -1,0 +1,1258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.integrasoftware.com.mx/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.integrasoftware.com.mx/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.integrasoftware.com.mx/">
+      <s:element name="CreaCFDI">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroFactura" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iTipoFactura" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroPersona" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sParametroOpcional" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sMetodoPago" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iImpTicket" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCFDIResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaCFDIResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="creaCFDIJs">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroFactura" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iTipoFactura" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroPersona" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sParametroOpcional" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sMetodoPago" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iImpTicket" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="creaCFDIJsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="creaCFDIJsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CancelaCFDI">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroFactura" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iTipo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sNombrePrograma" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroLlave" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sRfcEmisor" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sUuid" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sMotivo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sFolioSituacion" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CancelaCFDIResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CancelaCFDIResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCRP">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroPersona" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroPago" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCRPResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaCRPResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCRPJs">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroPersona" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroPago" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCRPJsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaCRPJsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaAnticipo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroAnticipo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sMetodoPago" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaAnticipoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaAnticipoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaPdfAcuseCancelacion">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="nombreCompleto" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="PATH" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rfc" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="folioFiscal" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="selloDigitalSat" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaPdfAcuseCancelacionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaPdfAcuseCancelacionResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaPdfReporteAcusesCancelados">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="nombreCompleto" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="PATH" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fecha" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sJSONDetalle" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaPdfReporteAcusesCanceladosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaPdfReporteAcusesCanceladosResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ConsultaCFDI">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="rfcEmisor" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="rfcReceptor" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="total" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="uuid" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ConsultaCFDIResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ConsultaCFDIResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCatalogoContable">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iTipoReporte" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sMes" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sAño" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBd" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCatalogoContableResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaCatalogoContableResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaPolizaContable">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iMes" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iAnio" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iTipoReporte" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sTipoSolicitud" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sNumOrden" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iTipoPoliza" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroDe" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroHasta" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sNumTramite" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaPolizaContableResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaPolizaContableResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaBalanzaContable">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iNumero_Empresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumero_Usuario" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iTipoReporte" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sTipoEnvio" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sMes" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sAño" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBd" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sFechaModificacion" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaBalanzaContableResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaBalanzaContableResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCartaPorte">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroFactura" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCartaPorteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaCartaPorteResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCartaPorteV3">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroFactura" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCartaPorteV3Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaCartaPorteV3Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCartaPorteJs">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroFactura" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCartaPorteJsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaCartaPorteJsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCartaPorteArchivo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroFactura" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCartaPorteArchivoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaCartaPorteArchivoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCartaPorteArchivoXML">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroFactura" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreaCartaPorteArchivoXMLResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreaCartaPorteArchivoXMLResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenArchivosCFDiBase64">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sRuta" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenArchivosCFDiBase64Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenArchivosCFDiBase64Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenArchivosBase64Js">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sRuta" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenArchivosBase64JsResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenArchivosBase64JsResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenArchivosBase64pfd">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sRuta" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iCancelado" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenArchivosBase64pfdResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenArchivosBase64pfdResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GuardaArchivosCFDiBase64">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sRuta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sXmlBase64" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sPDFBase64" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sNombre" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GuardaArchivosCFDiBase64Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GuardaArchivosCFDiBase64Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReenviarCorreoFactura">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroFactura" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iTipoFactura" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sParametroOpcional" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sRuta" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReenviarCorreoFacturaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ReenviarCorreoFacturaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReportesMuestraMiKonexus">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroReporte" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroReporteCRP" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReportesMuestraMiKonexusResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ReportesMuestraMiKonexusResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CrearDirectoriosMiKonexus">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iNumero_Empresa" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sSucursal" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CrearDirectoriosMiKonexusResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CrearDirectoriosMiKonexusResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ModificarArchivosTimbrado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iNumero_Empresa" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sNombreCer" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sNombreKey" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sNombreLogo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sRuta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sContrasena" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBase64Cer" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBase64Key" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBase64Logo" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ModificarArchivosTimbradoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ModificarArchivosTimbradoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidaEstatusSAT">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="sRfcEmisor" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sRfcReceptor" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="sUuid" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="Total" type="s:decimal" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ValidaEstatusSATResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="ValidaEstatusSATResult" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReporteCXCPagos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroFactura" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="iTipoFactura" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="sBaseDatos" type="s:string" />
+            <s:element minOccurs="1" maxOccurs="1" name="iNumeroEmpresa" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ReporteCXCPagosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ReporteCXCPagosResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="CreaCFDISoapIn">
+    <wsdl:part name="parameters" element="tns:CreaCFDI" />
+  </wsdl:message>
+  <wsdl:message name="CreaCFDISoapOut">
+    <wsdl:part name="parameters" element="tns:CreaCFDIResponse" />
+  </wsdl:message>
+  <wsdl:message name="creaCFDIJsSoapIn">
+    <wsdl:part name="parameters" element="tns:creaCFDIJs" />
+  </wsdl:message>
+  <wsdl:message name="creaCFDIJsSoapOut">
+    <wsdl:part name="parameters" element="tns:creaCFDIJsResponse" />
+  </wsdl:message>
+  <wsdl:message name="CancelaCFDISoapIn">
+    <wsdl:part name="parameters" element="tns:CancelaCFDI" />
+  </wsdl:message>
+  <wsdl:message name="CancelaCFDISoapOut">
+    <wsdl:part name="parameters" element="tns:CancelaCFDIResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaCRPSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaCRP" />
+  </wsdl:message>
+  <wsdl:message name="CreaCRPSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaCRPResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaCRPJsSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaCRPJs" />
+  </wsdl:message>
+  <wsdl:message name="CreaCRPJsSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaCRPJsResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaAnticipoSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaAnticipo" />
+  </wsdl:message>
+  <wsdl:message name="CreaAnticipoSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaAnticipoResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaPdfAcuseCancelacionSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaPdfAcuseCancelacion" />
+  </wsdl:message>
+  <wsdl:message name="CreaPdfAcuseCancelacionSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaPdfAcuseCancelacionResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaPdfReporteAcusesCanceladosSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaPdfReporteAcusesCancelados" />
+  </wsdl:message>
+  <wsdl:message name="CreaPdfReporteAcusesCanceladosSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaPdfReporteAcusesCanceladosResponse" />
+  </wsdl:message>
+  <wsdl:message name="ConsultaCFDISoapIn">
+    <wsdl:part name="parameters" element="tns:ConsultaCFDI" />
+  </wsdl:message>
+  <wsdl:message name="ConsultaCFDISoapOut">
+    <wsdl:part name="parameters" element="tns:ConsultaCFDIResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaCatalogoContableSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaCatalogoContable" />
+  </wsdl:message>
+  <wsdl:message name="CreaCatalogoContableSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaCatalogoContableResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaPolizaContableSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaPolizaContable" />
+  </wsdl:message>
+  <wsdl:message name="CreaPolizaContableSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaPolizaContableResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaBalanzaContableSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaBalanzaContable" />
+  </wsdl:message>
+  <wsdl:message name="CreaBalanzaContableSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaBalanzaContableResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaCartaPorteSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaCartaPorte" />
+  </wsdl:message>
+  <wsdl:message name="CreaCartaPorteSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaCartaPorteResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaCartaPorteV3SoapIn">
+    <wsdl:part name="parameters" element="tns:CreaCartaPorteV3" />
+  </wsdl:message>
+  <wsdl:message name="CreaCartaPorteV3SoapOut">
+    <wsdl:part name="parameters" element="tns:CreaCartaPorteV3Response" />
+  </wsdl:message>
+  <wsdl:message name="CreaCartaPorteJsSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaCartaPorteJs" />
+  </wsdl:message>
+  <wsdl:message name="CreaCartaPorteJsSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaCartaPorteJsResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaCartaPorteArchivoSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaCartaPorteArchivo" />
+  </wsdl:message>
+  <wsdl:message name="CreaCartaPorteArchivoSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaCartaPorteArchivoResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreaCartaPorteArchivoXMLSoapIn">
+    <wsdl:part name="parameters" element="tns:CreaCartaPorteArchivoXML" />
+  </wsdl:message>
+  <wsdl:message name="CreaCartaPorteArchivoXMLSoapOut">
+    <wsdl:part name="parameters" element="tns:CreaCartaPorteArchivoXMLResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenArchivosCFDiBase64SoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenArchivosCFDiBase64" />
+  </wsdl:message>
+  <wsdl:message name="ObtenArchivosCFDiBase64SoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenArchivosCFDiBase64Response" />
+  </wsdl:message>
+  <wsdl:message name="ObtenArchivosBase64JsSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenArchivosBase64Js" />
+  </wsdl:message>
+  <wsdl:message name="ObtenArchivosBase64JsSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenArchivosBase64JsResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenArchivosBase64pfdSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenArchivosBase64pfd" />
+  </wsdl:message>
+  <wsdl:message name="ObtenArchivosBase64pfdSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenArchivosBase64pfdResponse" />
+  </wsdl:message>
+  <wsdl:message name="GuardaArchivosCFDiBase64SoapIn">
+    <wsdl:part name="parameters" element="tns:GuardaArchivosCFDiBase64" />
+  </wsdl:message>
+  <wsdl:message name="GuardaArchivosCFDiBase64SoapOut">
+    <wsdl:part name="parameters" element="tns:GuardaArchivosCFDiBase64Response" />
+  </wsdl:message>
+  <wsdl:message name="ReenviarCorreoFacturaSoapIn">
+    <wsdl:part name="parameters" element="tns:ReenviarCorreoFactura" />
+  </wsdl:message>
+  <wsdl:message name="ReenviarCorreoFacturaSoapOut">
+    <wsdl:part name="parameters" element="tns:ReenviarCorreoFacturaResponse" />
+  </wsdl:message>
+  <wsdl:message name="ReportesMuestraMiKonexusSoapIn">
+    <wsdl:part name="parameters" element="tns:ReportesMuestraMiKonexus" />
+  </wsdl:message>
+  <wsdl:message name="ReportesMuestraMiKonexusSoapOut">
+    <wsdl:part name="parameters" element="tns:ReportesMuestraMiKonexusResponse" />
+  </wsdl:message>
+  <wsdl:message name="CrearDirectoriosMiKonexusSoapIn">
+    <wsdl:part name="parameters" element="tns:CrearDirectoriosMiKonexus" />
+  </wsdl:message>
+  <wsdl:message name="CrearDirectoriosMiKonexusSoapOut">
+    <wsdl:part name="parameters" element="tns:CrearDirectoriosMiKonexusResponse" />
+  </wsdl:message>
+  <wsdl:message name="ModificarArchivosTimbradoSoapIn">
+    <wsdl:part name="parameters" element="tns:ModificarArchivosTimbrado" />
+  </wsdl:message>
+  <wsdl:message name="ModificarArchivosTimbradoSoapOut">
+    <wsdl:part name="parameters" element="tns:ModificarArchivosTimbradoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ValidaEstatusSATSoapIn">
+    <wsdl:part name="parameters" element="tns:ValidaEstatusSAT" />
+  </wsdl:message>
+  <wsdl:message name="ValidaEstatusSATSoapOut">
+    <wsdl:part name="parameters" element="tns:ValidaEstatusSATResponse" />
+  </wsdl:message>
+  <wsdl:message name="ReporteCXCPagosSoapIn">
+    <wsdl:part name="parameters" element="tns:ReporteCXCPagos" />
+  </wsdl:message>
+  <wsdl:message name="ReporteCXCPagosSoapOut">
+    <wsdl:part name="parameters" element="tns:ReporteCXCPagosResponse" />
+  </wsdl:message>
+  <wsdl:portType name="ServicioCFDISoap">
+    <wsdl:operation name="CreaCFDI">
+      <wsdl:input message="tns:CreaCFDISoapIn" />
+      <wsdl:output message="tns:CreaCFDISoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="creaCFDIJs">
+      <wsdl:input message="tns:creaCFDIJsSoapIn" />
+      <wsdl:output message="tns:creaCFDIJsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CancelaCFDI">
+      <wsdl:input message="tns:CancelaCFDISoapIn" />
+      <wsdl:output message="tns:CancelaCFDISoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaCRP">
+      <wsdl:input message="tns:CreaCRPSoapIn" />
+      <wsdl:output message="tns:CreaCRPSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaCRPJs">
+      <wsdl:input message="tns:CreaCRPJsSoapIn" />
+      <wsdl:output message="tns:CreaCRPJsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaAnticipo">
+      <wsdl:input message="tns:CreaAnticipoSoapIn" />
+      <wsdl:output message="tns:CreaAnticipoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaPdfAcuseCancelacion">
+      <wsdl:input message="tns:CreaPdfAcuseCancelacionSoapIn" />
+      <wsdl:output message="tns:CreaPdfAcuseCancelacionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaPdfReporteAcusesCancelados">
+      <wsdl:input message="tns:CreaPdfReporteAcusesCanceladosSoapIn" />
+      <wsdl:output message="tns:CreaPdfReporteAcusesCanceladosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ConsultaCFDI">
+      <wsdl:input message="tns:ConsultaCFDISoapIn" />
+      <wsdl:output message="tns:ConsultaCFDISoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaCatalogoContable">
+      <wsdl:input message="tns:CreaCatalogoContableSoapIn" />
+      <wsdl:output message="tns:CreaCatalogoContableSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaPolizaContable">
+      <wsdl:input message="tns:CreaPolizaContableSoapIn" />
+      <wsdl:output message="tns:CreaPolizaContableSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaBalanzaContable">
+      <wsdl:input message="tns:CreaBalanzaContableSoapIn" />
+      <wsdl:output message="tns:CreaBalanzaContableSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorte">
+      <wsdl:input message="tns:CreaCartaPorteSoapIn" />
+      <wsdl:output message="tns:CreaCartaPorteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteV3">
+      <wsdl:input message="tns:CreaCartaPorteV3SoapIn" />
+      <wsdl:output message="tns:CreaCartaPorteV3SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteJs">
+      <wsdl:input message="tns:CreaCartaPorteJsSoapIn" />
+      <wsdl:output message="tns:CreaCartaPorteJsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteArchivo">
+      <wsdl:input message="tns:CreaCartaPorteArchivoSoapIn" />
+      <wsdl:output message="tns:CreaCartaPorteArchivoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteArchivoXML">
+      <wsdl:input message="tns:CreaCartaPorteArchivoXMLSoapIn" />
+      <wsdl:output message="tns:CreaCartaPorteArchivoXMLSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenArchivosCFDiBase64">
+      <wsdl:input message="tns:ObtenArchivosCFDiBase64SoapIn" />
+      <wsdl:output message="tns:ObtenArchivosCFDiBase64SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenArchivosBase64Js">
+      <wsdl:input message="tns:ObtenArchivosBase64JsSoapIn" />
+      <wsdl:output message="tns:ObtenArchivosBase64JsSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenArchivosBase64pfd">
+      <wsdl:input message="tns:ObtenArchivosBase64pfdSoapIn" />
+      <wsdl:output message="tns:ObtenArchivosBase64pfdSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GuardaArchivosCFDiBase64">
+      <wsdl:input message="tns:GuardaArchivosCFDiBase64SoapIn" />
+      <wsdl:output message="tns:GuardaArchivosCFDiBase64SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ReenviarCorreoFactura">
+      <wsdl:input message="tns:ReenviarCorreoFacturaSoapIn" />
+      <wsdl:output message="tns:ReenviarCorreoFacturaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ReportesMuestraMiKonexus">
+      <wsdl:input message="tns:ReportesMuestraMiKonexusSoapIn" />
+      <wsdl:output message="tns:ReportesMuestraMiKonexusSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CrearDirectoriosMiKonexus">
+      <wsdl:input message="tns:CrearDirectoriosMiKonexusSoapIn" />
+      <wsdl:output message="tns:CrearDirectoriosMiKonexusSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ModificarArchivosTimbrado">
+      <wsdl:input message="tns:ModificarArchivosTimbradoSoapIn" />
+      <wsdl:output message="tns:ModificarArchivosTimbradoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ValidaEstatusSAT">
+      <wsdl:input message="tns:ValidaEstatusSATSoapIn" />
+      <wsdl:output message="tns:ValidaEstatusSATSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ReporteCXCPagos">
+      <wsdl:input message="tns:ReporteCXCPagosSoapIn" />
+      <wsdl:output message="tns:ReporteCXCPagosSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="ServicioCFDISoap" type="tns:ServicioCFDISoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="CreaCFDI">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaCFDI" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="creaCFDIJs">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/creaCFDIJs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CancelaCFDI">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CancelaCFDI" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCRP">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaCRP" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCRPJs">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaCRPJs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaAnticipo">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaAnticipo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaPdfAcuseCancelacion">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaPdfAcuseCancelacion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaPdfReporteAcusesCancelados">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaPdfReporteAcusesCancelados" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ConsultaCFDI">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/ConsultaCFDI" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCatalogoContable">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaCatalogoContable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaPolizaContable">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaPolizaContable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaBalanzaContable">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaBalanzaContable" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorte">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaCartaPorte" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteV3">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaCartaPorteV3" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteJs">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaCartaPorteJs" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteArchivo">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaCartaPorteArchivo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteArchivoXML">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CreaCartaPorteArchivoXML" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenArchivosCFDiBase64">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/ObtenArchivosCFDiBase64" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenArchivosBase64Js">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/ObtenArchivosBase64Js" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenArchivosBase64pfd">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/ObtenArchivosBase64pfd" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GuardaArchivosCFDiBase64">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/GuardaArchivosCFDiBase64" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReenviarCorreoFactura">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/ReenviarCorreoFactura" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReportesMuestraMiKonexus">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/ReportesMuestraMiKonexus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CrearDirectoriosMiKonexus">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/CrearDirectoriosMiKonexus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ModificarArchivosTimbrado">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/ModificarArchivosTimbrado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidaEstatusSAT">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/ValidaEstatusSAT" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReporteCXCPagos">
+      <soap:operation soapAction="http://www.integrasoftware.com.mx/ReporteCXCPagos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="ServicioCFDISoap12" type="tns:ServicioCFDISoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="CreaCFDI">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaCFDI" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="creaCFDIJs">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/creaCFDIJs" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CancelaCFDI">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CancelaCFDI" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCRP">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaCRP" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCRPJs">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaCRPJs" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaAnticipo">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaAnticipo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaPdfAcuseCancelacion">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaPdfAcuseCancelacion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaPdfReporteAcusesCancelados">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaPdfReporteAcusesCancelados" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ConsultaCFDI">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/ConsultaCFDI" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCatalogoContable">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaCatalogoContable" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaPolizaContable">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaPolizaContable" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaBalanzaContable">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaBalanzaContable" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorte">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaCartaPorte" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteV3">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaCartaPorteV3" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteJs">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaCartaPorteJs" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteArchivo">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaCartaPorteArchivo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreaCartaPorteArchivoXML">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CreaCartaPorteArchivoXML" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenArchivosCFDiBase64">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/ObtenArchivosCFDiBase64" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenArchivosBase64Js">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/ObtenArchivosBase64Js" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenArchivosBase64pfd">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/ObtenArchivosBase64pfd" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GuardaArchivosCFDiBase64">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/GuardaArchivosCFDiBase64" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReenviarCorreoFactura">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/ReenviarCorreoFactura" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReportesMuestraMiKonexus">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/ReportesMuestraMiKonexus" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CrearDirectoriosMiKonexus">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/CrearDirectoriosMiKonexus" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ModificarArchivosTimbrado">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/ModificarArchivosTimbrado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ValidaEstatusSAT">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/ValidaEstatusSAT" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ReporteCXCPagos">
+      <soap12:operation soapAction="http://www.integrasoftware.com.mx/ReporteCXCPagos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ServicioCFDI">
+    <wsdl:port name="ServicioCFDISoap" binding="tns:ServicioCFDISoap">
+      <soap:address location="http://54.158.168.177/Timbrado40/ServicioCFDI.asmx" />
+    </wsdl:port>
+    <wsdl:port name="ServicioCFDISoap12" binding="tns:ServicioCFDISoap12">
+      <soap12:address location="http://54.158.168.177/Timbrado40/ServicioCFDI.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
