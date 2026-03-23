@@ -26,7 +26,7 @@ namespace Servicio_Sistema_Gestion_Transporte
         [WebMethod(Description = "listaDatos")]
         public object Obtiene_Datos_Choferes(string sBaseDatos, int iIdEmpresa)
         {
-            return new CatalogosBS(sBaseDatos.Trim().ToUpper()).Obtiene_Datos_Choferes(iIdEmpresa);
+            return new CatalogosBS(sBaseDatos.Trim().ToUpper()).Obtiene_Datos_Choferes(iIdEmpresa); 
         }
     }
 }
